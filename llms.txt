@@ -1,0 +1,23 @@
+# flo Intelligence in Motion
+
+> AI automation and web design studio for solo operators and small teams, founded by Phillip Bowers. flo builds lead and calendar automation, custom AI for admin work, websites that book calls, and Power BI dashboards. Projects are quoted after a free 30-minute discovery call.
+
+## Services
+- [Small Business Websites That Book Calls](https://flointelligence.netlify.app/services/websites): flo Intelligence in Motion designs and builds custom websites for small businesses, nonprofits and personal brands. Each site is mobile-first, has booking or lead capture on the page, and ships with search optimization and structured data already in place. You own the site and the source when it is finished.
+- [Lead & Calendar Automation for Small Business](https://flointelligence.netlify.app/services/lead-automation): Lead and calendar automation is a system that captures every new inquiry, replies right away, asks your intake questions and offers a time on your calendar. flo Intelligence in Motion builds it for solo operators and small teams around the phone number, inbox and calendar they already use, with a log of everything it sends.
+- [Custom AI for Admin Work](https://flointelligence.netlify.app/services/ai-admin): Custom AI can draft replies, sort an inbox, summarize documents and assemble recurring reports. flo Intelligence in Motion builds these assistants on your own templates, history and rules, so the output sounds like your business. Each one has a single defined job, and you approve anything that goes to a client.
+- [Power BI Dashboards for Small Business](https://flointelligence.netlify.app/services/dashboards): A Power BI dashboard pulls revenue, jobs and costs out of separate apps and spreadsheets into one view that refreshes on a schedule. flo Intelligence in Motion connects the sources, cleans the data and designs the view around the few numbers you act on, so you can read the state of the business in about thirty seconds.
+
+## Client work
+- [Seis Luces](https://seisluces.org): A bilingual website for a nonprofit, built around giving, events and community.
+- [Heart of the Homily](https://heartofthehomily.com): A bilingual home for a daily podcast, with every new episode ready to play.
+- [Petite Le Pham](https://www.petitelepham.com): An elegant website for a wellness practice, with offerings and booking in one place.
+- [Capital City Consulting](https://cccfla.com): AI consulting for a public affairs firm.
+- American Precision Woodwork: Client intake automation for a custom woodworking shop.
+- [Icon Barbershop](https://iconbarbershop.netlify.app): A mobile-first website for a modern barbershop.
+- [Claudio Alejandro Vivas](https://claudiovivas.netlify.app): A bilingual career website for a professional football coach.
+- [Cameron Johnson](https://camjohnson.netlify.app): A profile website for a soccer player, with highlights and stats.
+
+## Contact
+- [Book a discovery call](https://cal.com/flo-intelligence-6v0495/flointelligence30)
+- hello.flo.finance@gmail.com

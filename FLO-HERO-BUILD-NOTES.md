@@ -1,3 +1,18 @@
+# flo hero: paper into planes (built 2026-12-22)
+
+The homepage hero is `assets/hero-paper.js`: quotes, invoices and missed-call
+lists drift in, fold into flo's paper-plane mark, and fly off.
+
+- One instanced mesh. The fold happens in the vertex shader; 84 sheets on desktop, 34 in portrait.
+- Motion is a function of time only, so any frame can be reproduced: `__floHero.hold(12)` freezes, `__floHero.play()` resumes.
+- The mirrored half of each sheet has reversed winding. Undo that and half of every sheet goes blank.
+- Portrait uses its own flight path below the copy. The CSS mask in `home.css` keeps paper out from behind the text.
+- Reduced motion and no-WebGL show `assets/hero-still.webp` / `hero-still-m.webp`, and three.js is not downloaded for reduced motion. `media/flo-og.jpg` is the same frame. Retake all three if the hero changes.
+
+Everything below describes the previous flow-field hero and is kept for its reasoning.
+
+---
+
 # flo — Hero: Flow-Field Waves (SHIPPED 2026-10-25)
 
 The homepage hero is now a three.js flow-field, per *Hero Direction — Flow-Field

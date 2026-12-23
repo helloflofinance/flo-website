@@ -11,14 +11,16 @@
   --mid:    #0F2C6C;
   --accent: #144FCA;
   --cyan:   #00CFFF;
-  --slate:  #7A8BA8;
+  --slate:  #9DADC8;
   --silver: #C8D8F0;
   --light:  #F8F9FB;
   --white:  #FFFFFF;
   --b:      rgba(255,255,255,0.07);
   --f:      'Poppins',system-ui,sans-serif;
 }
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
 body{font-family:var(--f);background:var(--dark);color:var(--white);overflow-x:hidden;-webkit-font-smoothing:antialiased}
 
 /* NAV */
@@ -26,7 +28,7 @@ body{font-family:var(--f);background:var(--dark);color:var(--white);overflow-x:h
    doesn't change geometry between pages — a bar that changes shape as you
    navigate reads as a bug. Dark glass is the default; the homepage adds a
    light state for the stretch where it sits over the light hero. */
-nav{position:fixed;top:14px;left:50%;right:auto;transform:translateX(-50%);z-index:900;
+#nav{position:fixed;top:14px;left:50%;right:auto;transform:translateX(-50%);z-index:900;
   display:flex;align-items:center;justify-content:space-between;
   width:min(1380px,calc(100% - 28px));height:58px;border-radius:100px;
   padding:0 10px 0 22px;
@@ -36,6 +38,13 @@ nav{position:fixed;top:14px;left:50%;right:auto;transform:translateX(-50%);z-ind
   box-shadow:0 10px 34px rgba(0,0,0,0.34);
   transition:background .35s,border-color .35s,box-shadow .35s;}
 .logo{text-decoration:none;}
+.logo img{display:block;height:32px;width:auto;}
+.logo .lg-n,#nav.glass-light .lg-w{display:none;}
+#nav.glass-light .lg-n{display:block;}
+#nav.glass-light{background:rgba(255,255,255,.78);border-color:#fff;box-shadow:0 10px 34px rgba(10,27,61,.12);}
+#nav.glass-light .nav-links a{color:#3C4B69;}
+#nav.glass-light .nav-links a:hover{color:var(--accent);background:rgba(20,79,202,.08);}
+#nav.glass-light .hamburger span{background:var(--navy);}
 .logo-text{font-size:22px;font-weight:700;font-family:var(--f);color:var(--white);letter-spacing:-0.5px;}
 .nav-links{display:flex;gap:2px;}
 .nav-links a{font-size:13px;font-weight:400;color:var(--slate);text-decoration:none;
@@ -82,11 +91,11 @@ nav{position:fixed;top:14px;left:50%;right:auto;transform:translateX(-50%);z-ind
 .btn-g:hover{color:var(--white);border-color:rgba(255,255,255,0.3);transform:translateY(-2px)}
 
 /* SECTION BASE */
-.sec{padding:clamp(60px,8vw,120px) clamp(24px,5vw,80px);}
+.sec{padding:clamp(56px,7vw,100px) clamp(24px,5vw,80px);}
 .wrap{max-width:1200px;margin:0 auto;}
 .ey{font-size:11px;font-weight:600;color:var(--cyan);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:14px;}
 .ey-d{color:var(--accent);}
-h2{font-size:clamp(26px,3.5vw,46px);font-weight:700;letter-spacing:-1.5px;line-height:1.1;margin-bottom:16px;}
+h2{font-size:clamp(28px,3.5vw,48px);font-weight:500;letter-spacing:-.035em;line-height:1.1;text-wrap:balance;margin-bottom:16px;}
 h2.dk{color:var(--navy);}
 .lead{font-size:clamp(14px,1.4vw,17px);font-weight:300;color:var(--slate);line-height:1.7;max-width:560px;}
 .lead.dk{color:#4A5568;}
@@ -112,11 +121,12 @@ footer{background:var(--dark);border-top:1px solid var(--b);
 .fcopy{max-width:1200px;margin:18px auto 0;padding-top:18px;
   border-top:1px solid rgba(255,255,255,0.04);
   display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;}
-.fcopy span{font-size:11px;color:rgba(122,139,168,0.45);}
+.fcopy span{font-size:11px;color:var(--slate);}
 
 /* SCROLL REVEAL */
-.rv{opacity:0;transform:translateY(16px);transition:opacity .65s ease,transform .65s ease;}
-.rv.in{opacity:1;transform:none;}
+/* scoped to .js so nothing is hidden from a visitor or crawler without scripts */
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity .65s ease,transform .65s ease;}
+.js .rv.in{opacity:1;transform:none;}
 
 /* SHELL RESPONSIVE — page components handle their own breakpoints */
 @media(max-width:900px){
@@ -131,7 +141,7 @@ footer{background:var(--dark);border-top:1px solid var(--b);
   .btn-p,.btn-g{width:100%;justify-content:center;}
 }
 @media(prefers-reduced-motion:reduce){
-  .rv{opacity:1;transform:none;}
+  .js .rv{opacity:1;transform:none;}
   .nav-new::after{animation:none;opacity:1}
   *{animation-duration:.01ms!important;transition-duration:.01ms!important;}
 }
